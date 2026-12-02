@@ -158,7 +158,7 @@ Personal project I am also investing a lot of time in, to make Symbian usable to
 
 <div align="center">
   <a href="https://github.com/resymbian/" target="_blank">
-    <img src="https://hosted.inled.es/cdn/resymbian-logo-cuadrado-fondo.png" width="80" alt="Resymbian logo"><br>
+    <img src="https://hosted.inled.es/img/resymbian-logo-cuadrado-fondo.png" width="80" alt="Resymbian logo"><br>
     <b>Resymbian</b>
   </a>
 </div>
