@@ -42,7 +42,7 @@ Private? Yes. Free? Yes. Open source? Yes.
     <tr>
       <td align="center" width="250" valign="top">
         <a href="https://os.inled.es" target="_blank">
-          <img src="https://hosted.inled.es/cdn/pulsar-logo-simple-sf.png" width="120" alt="Pulsar OS logo"><br>
+          <img src="https://hosted.inled.es/img/pulsar-logo-simple-sf.png" width="120" alt="Pulsar OS logo"><br>
           <b>Pulsar OS</b>
         </a><br>
         <sub>Private? Yes. Free? Yes. Open source? Yes.</sub>
@@ -60,7 +60,7 @@ Safari browser clone built on Firefox with maximum freedom, compatibility, and t
     <tr>
       <td align="center" width="250" valign="top">
         <a href="https://inled.es/apps/seafari" target="_blank">
-          <img src="https://hosted.inled.es/seafari.png" width="120" alt="Seafari logo"><br>
+          <img src="https://hosted.inled.es/img/seafari.png" width="120" alt="Seafari logo"><br>
           <b>Seafari</b>
         </a><br>
         <sub>Tor support and custom user agent.</sub>
@@ -77,21 +77,21 @@ The office suite that runs in the browser, is 100% private, uploads nothing to t
   <tr>
     <td align="center" width="250" valign="top">
       <a href="https://office.inled.es/" target="_blank">
-        <img src="https://hosted.inled.es/cdn/insuite.svg" width="120" alt="Insuite Office logo"><br>
+        <img src="https://hosted.inled.es/img/insuite.svg" width="120" alt="Insuite Office logo"><br>
         <b>Insuite Office</b>
       </a><br>
       <sub>Private office suite running in the browser.</sub>
     </td>
     <td align="center" width="250" valign="top">
       <a href="https://iccount.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/cdn/inled-ring-v2-logo.png" width="80" alt="iccount logo"><br>
+        <img src="https://hosted.inled.es/img/inled-ring-v2-logo.png" width="80" alt="iccount logo"><br>
         <b>iccount</b>
       </a><br>
       <sub>The ecosystem's identity layer: OAuth 2.0 and OpenID Connect, zero-knowledge by design.</sub>
     </td>
     <td align="center" width="250" valign="top">
       <a href="https://mymetadata.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/mymetadata.svg" width="80" alt="MyMetadata logo"><br>
+        <img src="https://hosted.inled.es/img/mymetadata.svg" width="80" alt="MyMetadata logo"><br>
         <b>MyMetadata</b>
       </a><br>
       <sub>Metadata removers upload your file to their servers. We do not; everything is processed in your own browser.</sub>
@@ -112,21 +112,21 @@ The office suite that runs in the browser, is 100% private, uploads nothing to t
   <tr>
     <td align="center" width="250" valign="top">
       <a href="https://inled.es/apps/ai-exporter" target="_blank">
-        <img src="https://hosted.inled.es/aiexporter.png" width="80" alt="AI Exporter logo"><br>
+        <img src="https://hosted.inled.es/img/aiexporter.png" width="80" alt="AI Exporter logo"><br>
         <b>AI Exporter</b>
       </a><br>
       <sub>Export your AI conversations 100% free to WORD, PDF, MD, TXT, and JSON.</sub>
     </td>
     <td align="center" width="250" valign="top">
       <a href="https://inled.es/apps/discord-translate" target="_blank">
-        <img src="https://hosted.inled.es/cdn/discord-translate.png" width="80" alt="Discord Translate logo"><br>
+        <img src="https://hosted.inled.es/img/discord-translate.png" width="80" alt="Discord Translate logo"><br>
         <b>Discord Translate</b>
       </a><br>
       <sub>Automatic or manual translation from the right-click menu. Free, no API key.</sub>
     </td>
     <td align="center" width="250" valign="top">
       <a href="https://inled.es/apps/tabnest" target="_blank">
-        <img src="https://hosted.inled.es/tabnest.png" width="80" alt="TabNest logo"><br>
+        <img src="https://hosted.inled.es/img/tabnest.png" width="80" alt="TabNest logo"><br>
         <b>TabNest</b>
       </a><br>
       <sub>Your personal control center in every new tab: TV, radio, and news.</sub>
@@ -140,7 +140,7 @@ The office suite that runs in the browser, is 100% private, uploads nothing to t
   <tr>
     <td align="center" width="250" valign="top">
       <a href="https://mdpedia.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/mdpedia.png" width="80" alt="MDPEDIA logo"><br>
+        <img src="https://hosted.inled.es/img/mdpedia.png" width="80" alt="MDPEDIA logo"><br>
         <b>MDPEDIA</b>
       </a><br>
       <sub>Knowledge for the AI era. The Wikipedia for AI agents.</sub>
