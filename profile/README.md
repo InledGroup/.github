@@ -39,11 +39,9 @@ If you want to collaborate on any useful project, please see our [contribution g
 
 ## Projects
 
-### Pulsar OS
-
-The Linux distribution that replaces Mac and will replace Windows and Android TV. This is the project we dedicate most of our time to.
-
-Private? Yes. Free? Yes. Open source? Yes.
+<h2 align="center">Pulsar OS</h2>
+<p align="center">The Linux distribution that replaces Mac and will replace Windows and Android TV. This is the project we dedicate most of our time to.</p>
+<p align="center">Private? Yes. Free? Yes. Open source? Yes.</p>
 
 <div align="center">
   <table border="0">
@@ -59,9 +57,8 @@ Private? Yes. Free? Yes. Open source? Yes.
   </table>
 </div>
 
-### Seafari
-
-Safari browser clone built on Firefox with maximum freedom, compatibility, and thousands of extensions. Now with Tor support and custom user agent.
+<h2 align="center">Seafari</h2>
+<p align="center">Safari browser clone built on Firefox with maximum freedom, compatibility, and thousands of extensions. Now with Tor support and custom user agent.</p>
 
 <div align="center">
   <table border="0">
@@ -77,9 +74,8 @@ Safari browser clone built on Firefox with maximum freedom, compatibility, and t
   </table>
 </div>
 
-### 100% private office suite made in Spain
-
-The office suite that runs in the browser, is 100% private, uploads nothing to the cloud, requires no account, and is 100% made in Spain.
+<h2 align="center">100% private office suite made in Spain</h2>
+<p align="center">The office suite that runs in the browser, is 100% private, uploads nothing to the cloud, requires no account, and is 100% made in Spain.</p>
 
 <table border="0">
   <tr>
@@ -114,7 +110,7 @@ The office suite that runs in the browser, is 100% private, uploads nothing to t
   </tr>
 </table>
 
-### Chrome extensions
+<h2 align="center">Chrome extensions</h2>
 
 <table border="0">
   <tr>
@@ -142,7 +138,7 @@ The office suite that runs in the browser, is 100% private, uploads nothing to t
   </tr>
 </table>
 
-### Other projects
+<h2 align="center">Other projects</h2>
 
 <table border="0">
   <tr>
@@ -170,6 +166,16 @@ Personal project I am also investing a lot of time in, to make Symbian usable to
     <b>Resymbian</b>
   </a>
 </div>
+
+## About me
+
+I am JaimeGH, founder of Inled Group. I maintain all the projects hosted in this organization.
+
+Inled is a registered brand whose name came about a long time ago. It occurred to me when I was young, when I already dreamed of having a brand. I don't remember what meaning it had or how the name came about, but the best part is what it has become and what we will achieve in the future.
+
+Inled began with projects developed by its founder on a personal basis, and took on a community dimension following the launch of the Codexbar port for GNOME, which was praised by Peter Steinberger himself. Today, we have a growing community actively developing the PulsarOS operating system. Contributions from the different perspectives of each person are what make Inled evolve and go further, learning new things every day.
+
+If you want to collaborate on any useful project, please see our [contribution guide](https://help.inled.es/help/contribute-to-inled-projects/).
 
 ---
 
