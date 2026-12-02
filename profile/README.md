@@ -37,7 +37,7 @@ Do you want Mac, Windows, or Android TV looks combined with stability, security,
 
 Pulsar OS is the Linux distribution that replaces Mac and will replace Windows and Android TV.
 
-Private? Yes. Free? Yes. Open source? Yes.
+Private? Yes. Free? Yes. Open source? Yes. [Fotos en la web]
 
 ### 100% private office suite made in Spain
 
@@ -46,7 +46,7 @@ Private? Yes. Free? Yes. Open source? Yes.
     <td align="center" width="250" valign="top">
       <a href="https://office.inled.es/" target="_blank">
         <img src="https://hosted.inled.es/img/insuite.svg" width="80" alt="Insuite Office logo"><br>
-        <b>Insuite Office</b>
+        <b>Insuite Office</b> <b>[Fotos en la web]</b>
       </a><br>
       <sub>The office suite that runs in the browser, is 100% private, uploads nothing to the cloud, requires no account, and is 100% made in Spain.</sub>
     </td>
@@ -65,87 +65,22 @@ Private? Yes. Free? Yes. Open source? Yes.
       <sub>Metadata removers upload your file to their servers. We do not; everything is processed in your own browser.</sub>
     </td>
   </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://insuite.inled.es/indoc" target="_blank">
-        <img src="https://hosted.inled.es/img/INDOC.png" width="80" alt="InDoc logo"><br>
-        <b>InDoc</b>
-      </a><br>
-      <sub>Collaborative online text and document editor.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://insuite.inled.es/inmd" target="_blank">
-        <img src="https://hosted.inled.es/img/inMD.png" width="80" alt="InMD logo"><br>
-        <b>InMD</b>
-      </a><br>
-      <sub>Powerful visual Markdown editor.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://insuite.inled.es/inlinked" target="_blank">
-        <img src="https://hosted.inled.es/img/INLINKED.png" width="80" alt="InLinked logo"><br>
-        <b>InLinked</b>
-      </a><br>
-      <sub>AI-powered LinkedIn post generator.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://insuite.inled.es/inqr" target="_blank">
-        <img src="https://hosted.inled.es/img/inqr.png" width="80" alt="InQR logo"><br>
-        <b>InQR</b>
-      </a><br>
-      <sub>Secure and private QR code generator.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://insuite.inled.es/mdpdf" target="_blank">
-        <img src="https://hosted.inled.es/img/MDPDF.png" width="80" alt="MDPDF Online logo"><br>
-        <b>MDPDF Online</b>
-      </a><br>
-      <sub>Convert Markdown to PDF from your browser.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://start.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/start-simple-blanco-sinfondo.png" width="80" alt="Start logo"><br>
-        <b>Start</b>
-      </a><br>
-      <sub>The search engine of search engines, the most private and made in Spain.</sub>
-    </td>
-  </tr>
 </table>
+
+### Seafari
+
+Safari browser clone built on Firefox with maximum freedom, compatibility, and thousands of extensions. [Fotos en la web]
 
 ### Apps for Linux
 
 <table border="0">
   <tr>
     <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/seafari" target="_blank">
-        <img src="https://hosted.inled.es/img/seafari.png" width="80" alt="Seafari logo"><br>
-        <b>Seafari</b>
-      </a><br>
-      <sub>Safari browser clone built on Firefox with maximum freedom, compatibility, and thousands of extensions.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
       <a href="https://inled.es/apps/codexbar-gnome" target="_blank">
         <img src="https://hosted.inled.es/img/codexbar-logo.png" width="80" alt="CodexBar for GNOME logo"><br>
         <b>CodexBar for GNOME</b>
       </a><br>
       <sub>Monitor AI provider usage directly in the GNOME bar.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/vozes" target="_blank">
-        <img src="https://hosted.inled.es/img/vozes.png" width="80" alt="Vozes logo"><br>
-        <b>Vozes</b>
-      </a><br>
-      <sub>Voice typing for Linux, 100% local, private, and instant.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/droidtux" target="_blank">
-        <img src="https://hosted.inled.es/img/droidtux.png" width="80" alt="DroidTux logo"><br>
-        <b>DroidTux</b>
-      </a><br>
-      <sub>Run Android apps directly on your Linux desktop with full integration.</sub>
     </td>
     <td align="center" width="250" valign="top">
       <a href="https://inled.es/apps/appinstall" target="_blank">
@@ -155,11 +90,11 @@ Private? Yes. Free? Yes. Open source? Yes.
       <sub>Your all-in-one package manager: install, uninstall, and manage apps with ease.</sub>
     </td>
     <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/moodlenotifier" target="_blank">
-        <img src="https://hosted.inled.es/img/moodlenotifier.png" width="80" alt="Moodle Notifier logo"><br>
-        <b>Moodle Notifier</b>
+      <a href="https://inled.es/apps/ai-exporter" target="_blank">
+        <img src="https://hosted.inled.es/img/aiexporter.png" width="80" alt="AI Exporter logo"><br>
+        <b>AI Exporter</b>
       </a><br>
-      <sub>Stay up to date with your Moodle news.</sub>
+      <sub>Export your AI conversations 100% free to WORD, PDF, MD, TXT, and JSON.</sub>
     </td>
   </tr>
 </table>
@@ -169,25 +104,11 @@ Private? Yes. Free? Yes. Open source? Yes.
 <table border="0">
   <tr>
     <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/bautilus" target="_blank">
-        <img src="https://hosted.inled.es/img/bautilus.png" width="80" alt="Bautilus logo"><br>
-        <b>Bautilus</b>
-      </a><br>
-      <sub>Turn your browser into a Nautilus-style (GNOME) file explorer. Private and powerful.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
       <a href="https://inled.es/apps/tabnest" target="_blank">
         <img src="https://hosted.inled.es/img/tabnest.png" width="80" alt="TabNest logo"><br>
         <b>TabNest</b>
       </a><br>
       <sub>Your personal control center in every new tab: TV, radio, and news.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/cleany" target="_blank">
-        <img src="https://hosted.inled.es/img/cleany.png" width="80" alt="Cleany logo"><br>
-        <b>Cleany</b>
-      </a><br>
-      <sub>A perfect extension for public or shared computers.</sub>
     </td>
   </tr>
 </table>
@@ -197,18 +118,18 @@ Private? Yes. Free? Yes. Open source? Yes.
 <table border="0">
   <tr>
     <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/ai-exporter" target="_blank">
-        <img src="https://hosted.inled.es/img/aiexporter.png" width="80" alt="AI Exporter logo"><br>
-        <b>AI Exporter</b>
+      <a href="https://iccount.inled.es" target="_blank">
+        <img src="https://hosted.inled.es/img/inled-ring-v2-logo.png" width="80" alt="iccount logo"><br>
+        <b>iccount</b>
       </a><br>
-      <sub>Export your AI conversations 100% free to WORD, PDF, MD, TXT, and JSON.</sub>
+      <sub>The ecosystem's identity layer: OAuth 2.0 and OpenID Connect, zero-knowledge by design.</sub>
     </td>
     <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/web2skill" target="_blank">
-        <img src="https://hosted.inled.es/img/web2skill-w2s.png" width="80" alt="web2skill logo"><br>
-        <b>web2skill</b>
+      <a href="https://inled.es/apps/discord-translate" target="_blank">
+        <img src="https://hosted.inled.es/img/discord-translate.png" width="80" alt="Discord Translate logo"><br>
+        <b>Discord Translate</b>
       </a><br>
-      <sub>Convert web documentation into AI-optimized Markdown skills.</sub>
+      <sub>Automatic or manual translation from the right-click menu, below the message or replacing it. Free, no API key.</sub>
     </td>
     <td align="center" width="250" valign="top">
       <a href="https://mdpedia.inled.es" target="_blank">
@@ -216,29 +137,6 @@ Private? Yes. Free? Yes. Open source? Yes.
         <b>MDPEDIA</b>
       </a><br>
       <sub>Knowledge for the AI era. The Wikipedia for AI agents.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://oap.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/oap.png" width="80" alt="OAP logo"><br>
-        <b>OAP</b>
-      </a><br>
-      <sub>Set your goals and mark them as completed. Ideal for organization, autism, and ADHD.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://edge.inled.es/landing" target="_blank">
-        <img src="https://hosted.inled.es/img/inledai.svg" width="80" alt="Edge AI logo"><br>
-        <b>Edge AI</b>
-      </a><br>
-      <sub>The 100% private and local alternative to AI chatbots from OpenAI and Google.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://aicloud.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/inledai.svg" width="80" alt="AI Cloud logo"><br>
-        <b>AI Cloud</b>
-      </a><br>
-      <sub>Create private AI chatbots that run in the visitor's browser.</sub>
     </td>
   </tr>
 </table>
