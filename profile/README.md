@@ -33,22 +33,68 @@ If you want to collaborate on any useful project, please see our [contribution g
 
 ### Pulsar OS
 
-Do you want Mac, Windows, or Android TV looks combined with stability, security, and privacy? This is your distro. With more flavours than ice cream.
+The Linux distribution that replaces Mac and will replace Windows and Android TV. This is the project we dedicate most of our time to.
 
-Pulsar OS is the Linux distribution that replaces Mac and will replace Windows and Android TV.
+Private? Yes. Free? Yes. Open source? Yes.
 
-Private? Yes. Free? Yes. Open source? Yes. [Fotos en la web]
+<div align="center">
+  <table border="0">
+    <tr>
+      <td align="center" width="250" valign="top">
+        <a href="https://os.inled.es" target="_blank">
+          <img src="https://hosted.inled.es/cdn/pulsar-logo-simple-sf.png" width="120" alt="Pulsar OS logo"><br>
+          <b>Pulsar OS</b>
+        </a><br>
+        <sub>Private? Yes. Free? Yes. Open source? Yes.</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+### Seafari
+
+Safari browser clone built on Firefox with maximum freedom, compatibility, and thousands of extensions. Now with Tor support and custom user agent.
+
+<div align="center">
+  <table border="0">
+    <tr>
+      <td align="center" width="250" valign="top">
+        <a href="https://inled.es/apps/seafari" target="_blank">
+          <img src="https://hosted.inled.es/seafari.png" width="120" alt="Seafari logo"><br>
+          <b>Seafari</b>
+        </a><br>
+        <sub>Tor support and custom user agent.</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ### 100% private office suite made in Spain
+
+The office suite that runs in the browser, is 100% private, uploads nothing to the cloud, requires no account, and is 100% made in Spain.
 
 <table border="0">
   <tr>
     <td align="center" width="250" valign="top">
       <a href="https://office.inled.es/" target="_blank">
-        <img src="https://hosted.inled.es/img/insuite.svg" width="80" alt="Insuite Office logo"><br>
-        <b>Insuite Office</b> <b>[Fotos en la web]</b>
+        <img src="https://hosted.inled.es/cdn/insuite.svg" width="120" alt="Insuite Office logo"><br>
+        <b>Insuite Office</b>
       </a><br>
-      <sub>The office suite that runs in the browser, is 100% private, uploads nothing to the cloud, requires no account, and is 100% made in Spain.</sub>
+      <sub>Private office suite running in the browser.</sub>
+    </td>
+    <td align="center" width="250" valign="top">
+      <a href="https://iccount.inled.es" target="_blank">
+        <img src="https://hosted.inled.es/cdn/inled-ring-v2-logo.png" width="80" alt="iccount logo"><br>
+        <b>iccount</b>
+      </a><br>
+      <sub>The ecosystem's identity layer: OAuth 2.0 and OpenID Connect, zero-knowledge by design.</sub>
+    </td>
+    <td align="center" width="250" valign="top">
+      <a href="https://mymetadata.inled.es" target="_blank">
+        <img src="https://hosted.inled.es/mymetadata.svg" width="80" alt="MyMetadata logo"><br>
+        <b>MyMetadata</b>
+      </a><br>
+      <sub>Metadata removers upload your file to their servers. We do not; everything is processed in your own browser.</sub>
     </td>
     <td align="center" width="250" valign="top">
       <a href="https://mypdf.inled.es" target="_blank">
@@ -56,45 +102,6 @@ Private? Yes. Free? Yes. Open source? Yes. [Fotos en la web]
         <b>MyPDF</b>
       </a><br>
       <sub>The private and unlimited alternative to ilovePDF.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://mymetadata.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/mymetadata.svg" width="80" alt="MyMetadata logo"><br>
-        <b>MyMetadata</b>
-      </a><br>
-      <sub>Metadata removers upload your file to their servers. We do not; everything is processed in your own browser.</sub>
-    </td>
-  </tr>
-</table>
-
-### Seafari
-
-Safari browser clone built on Firefox with maximum freedom, compatibility, and thousands of extensions. [Fotos en la web]
-
-### Apps for Linux
-
-<table border="0">
-  <tr>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/codexbar-gnome" target="_blank">
-        <img src="https://hosted.inled.es/img/codexbar-logo.png" width="80" alt="CodexBar for GNOME logo"><br>
-        <b>CodexBar for GNOME</b>
-      </a><br>
-      <sub>Monitor AI provider usage directly in the GNOME bar.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/appinstall" target="_blank">
-        <img src="https://hosted.inled.es/img/swiftinstall-logo.png" width="80" alt="AppInstall logo"><br>
-        <b>AppInstall</b>
-      </a><br>
-      <sub>Your all-in-one package manager: install, uninstall, and manage apps with ease.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/ai-exporter" target="_blank">
-        <img src="https://hosted.inled.es/img/aiexporter.png" width="80" alt="AI Exporter logo"><br>
-        <b>AI Exporter</b>
-      </a><br>
-      <sub>Export your AI conversations 100% free to WORD, PDF, MD, TXT, and JSON.</sub>
     </td>
   </tr>
 </table>
@@ -104,8 +111,22 @@ Safari browser clone built on Firefox with maximum freedom, compatibility, and t
 <table border="0">
   <tr>
     <td align="center" width="250" valign="top">
+      <a href="https://inled.es/apps/ai-exporter" target="_blank">
+        <img src="https://hosted.inled.es/aiexporter.png" width="80" alt="AI Exporter logo"><br>
+        <b>AI Exporter</b>
+      </a><br>
+      <sub>Export your AI conversations 100% free to WORD, PDF, MD, TXT, and JSON.</sub>
+    </td>
+    <td align="center" width="250" valign="top">
+      <a href="https://inled.es/apps/discord-translate" target="_blank">
+        <img src="https://hosted.inled.es/cdn/discord-translate.png" width="80" alt="Discord Translate logo"><br>
+        <b>Discord Translate</b>
+      </a><br>
+      <sub>Automatic or manual translation from the right-click menu. Free, no API key.</sub>
+    </td>
+    <td align="center" width="250" valign="top">
       <a href="https://inled.es/apps/tabnest" target="_blank">
-        <img src="https://hosted.inled.es/img/tabnest.png" width="80" alt="TabNest logo"><br>
+        <img src="https://hosted.inled.es/tabnest.png" width="80" alt="TabNest logo"><br>
         <b>TabNest</b>
       </a><br>
       <sub>Your personal control center in every new tab: TV, radio, and news.</sub>
@@ -118,28 +139,29 @@ Safari browser clone built on Firefox with maximum freedom, compatibility, and t
 <table border="0">
   <tr>
     <td align="center" width="250" valign="top">
-      <a href="https://iccount.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/inled-ring-v2-logo.png" width="80" alt="iccount logo"><br>
-        <b>iccount</b>
-      </a><br>
-      <sub>The ecosystem's identity layer: OAuth 2.0 and OpenID Connect, zero-knowledge by design.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/discord-translate" target="_blank">
-        <img src="https://hosted.inled.es/img/discord-translate.png" width="80" alt="Discord Translate logo"><br>
-        <b>Discord Translate</b>
-      </a><br>
-      <sub>Automatic or manual translation from the right-click menu, below the message or replacing it. Free, no API key.</sub>
-    </td>
-    <td align="center" width="250" valign="top">
       <a href="https://mdpedia.inled.es" target="_blank">
-        <img src="https://hosted.inled.es/img/mdpedia.png" width="80" alt="MDPEDIA logo"><br>
+        <img src="https://hosted.inled.es/mdpedia.png" width="80" alt="MDPEDIA logo"><br>
         <b>MDPEDIA</b>
       </a><br>
       <sub>Knowledge for the AI era. The Wikipedia for AI agents.</sub>
     </td>
   </tr>
 </table>
+
+### Want to take over a project?
+
+We archive repositories we no longer maintain actively. If you want to take over any archived repository or any project we do not dedicate much attention to, get in touch with us.
+
+### Resymbian
+
+Personal project I am also investing a lot of time in, to make Symbian usable today.
+
+<div align="center">
+  <a href="https://github.com/resymbian/" target="_blank">
+    <img src="https://hosted.inled.es/cdn/resymbian-logo-cuadrado-fondo.png" width="80" alt="Resymbian logo"><br>
+    <b>Resymbian</b>
+  </a>
+</div>
 
 ---
 
