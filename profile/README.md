@@ -29,6 +29,14 @@ If you want to collaborate on any useful project, please see our [contribution g
 
 ---
 
+<div align="center">
+  <blockquote>
+    <p><b>Notice:</b> We have archived dozens of repositories we no longer maintain to focus on delivering the best experience on our most important projects. If you would like to take over any archived repository, please write to <b>hi@inled.es</b> or contact us on <b>Telegram</b> or <b>Discord</b>.</p>
+  </blockquote>
+</div>
+
+---
+
 ## Projects
 
 ### Pulsar OS
