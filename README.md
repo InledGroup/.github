@@ -22,11 +22,11 @@
 <table border="0">
   <tr>
     <td align="center" width="250" valign="top">
-      <a href="https://inled.es/apps/seafari" target="_blank">
-        <img src="https://hosted.inled.es/seafari.png" width="80" alt="Seafari logo"><br>
-        <b>Seafari</b>
+      <a href="https://inled.es/apps/sailor" target="_blank">
+        <img src="https://hosted.inled.es/sailor-icono-claro.svg" width="80" alt="Sailor logo"><br>
+        <b>Sailor</b>
       </a><br>
-      <sub>The Safari experience on Linux, now stable: switch how websites see you and make the browser yours with live wallpapers.</sub>
+      <sub>Sailor (formerly Seafari): the Safari experience on Linux and Windows. Switch how websites see you and make the browser yours with live wallpapers.</sub>
     </td>
     <td align="center" width="250" valign="top">
       <a href="https://inled.es/apps/codexbar-gnome" target="_blank">
